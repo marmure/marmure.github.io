@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <h1>Contact form</h1>
+    <nav><a href="index.html">← Back to home</a></nav>
+    <main>
+      <section>
+        <h2>Write to us</h2>
+        <p>Use this form to send us a message about the website.</p>
+
+        <form>
+          <p>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required>
+          </p>
+
+          <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+          </p>
+
+          <p>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="6" cols="40" required></textarea>
+          </p>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>© Israel Termure</p>
+    </footer>
+  </body>
+</html>
